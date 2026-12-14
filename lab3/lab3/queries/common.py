@@ -82,8 +82,19 @@ def list_group_averages(faculty_id):
             )
             .outerjoin(Student, Student.group_id == StudentGroup.group_id)
             .outerjoin(
+                GroupSubject,
+                and_(
+                    GroupSubject.group_id == StudentGroup.group_id,
+                    GroupSubject.assessment_type == 'exam'
+                )
+            )
+            .outerjoin(
                 SessionResult,
-                SessionResult.student_id == Student.student_id
+                and_(
+                    SessionResult.student_id == Student.student_id,
+                    SessionResult.group_subject_id
+                    == GroupSubject.group_subject_id
+                )
             )
             .where(Department.faculty_id == faculty_id)
             .group_by(StudentGroup.group_id, StudentGroup.group_number)
