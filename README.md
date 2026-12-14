@@ -2,7 +2,7 @@
 
 [Lab2_Sorokina.docx](https://github.com/user-attachments/files/33874025/Lab2_Sorokina.docx)
 
-[Lab3_Sorokina.docx](https://github.com/user-attachments/files/33928099/Lab3_Sorokina.docx)
+[Lab3_Sorokina.docx](https://github.com/user-attachments/files/36349443/Lab3_Sorokina.docx)
 
 
 # db-labs-dean-office
