@@ -1,0 +1,187 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f2f5f8;
+    color: #182f46;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+header {
+    background: #152e47;
+}
+
+main,
+nav {
+    max-width: 1130px;
+    padding: 0 24px;
+    margin: auto;
+}
+
+nav,
+.line,
+.tabs {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav {
+    padding: 18px 24px;
+    gap: 32px;
+}
+
+nav strong {
+    font-size: 26px;
+    font-weight: bold;
+    margin-right: 24px;
+}
+
+nav strong,
+nav a {
+    color: white;
+}
+
+a {
+    color: #00675e;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+h1 {
+    font-size: 34px;
+    font-weight: bold;
+    margin: 30px 0 20px;
+}
+
+section,
+.panel {
+    background: white;
+    border: 1px solid #d5dfe6;
+    border-radius: 12px;
+    overflow: auto;
+    margin: 20px 0;
+}
+
+.panel,
+section p {
+    padding: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th,
+td {
+    padding: 13px 16px;
+    border-bottom: 1px solid #e6ebef;
+}
+
+th {
+    background: #e2ebf0;
+    font-size: 15px;
+}
+
+tr:hover {
+    background: #f4faf9;
+}
+
+input,
+select,
+button,
+.btn {
+    border: 1px solid #bccbd5;
+    border-radius: 7px;
+    background: white;
+    font: inherit;
+    color: inherit;
+    max-width: 100%;
+    padding: 9px 13px;
+}
+
+button,
+.btn {
+    background: #006b60;
+    color: white;
+    border: 0;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.red {
+    background: #a33239;
+}
+
+.line input,
+.line select {
+    width: 410px;
+}
+
+.btn {
+    margin-left: auto;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.grid input,
+label select {
+    display: block;
+    width: 100%;
+    margin-top: 5px;
+}
+
+.tabs {
+    margin-bottom: 22px;
+}
+
+.tabs a {
+    padding: 6px 0;
+    color: #43576c;
+}
+
+.tabs .active {
+    border-bottom: 3px solid #007970;
+    color: #00675e;
+}
+
+@media (max-width: 620px) {
+
+    nav,
+    .line,
+    .tabs {
+        gap: 12px;
+    }
+
+    nav strong {
+        width: 100%;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    main {
+        padding: 0 12px;
+    }
+}
+
+td a + a {
+    margin-left: 12px;
+}
