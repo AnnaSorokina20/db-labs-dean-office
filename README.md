@@ -6,6 +6,8 @@
 
 [Lab4_Sorokina.docx](https://github.com/user-attachments/files/36379779/Lab4_Sorokina.docx)
 
+[Lab5_Sorokina.docx](https://github.com/user-attachments/files/36556815/Lab5_Sorokina.docx)
+
 
 # db-labs-dean-office
 Дисципліна: «Програмування баз даних та знань».
