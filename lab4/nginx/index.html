@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Деканат — лабораторна №4</title>
+</head>
+<body>
+    <h1>Картка студента</h1>
+
+    <form id="student-form">
+        <label for="student-id">ID студента:</label>
+        <input id="student-id" type="number" min="1" value="1" required>
+        <button type="submit">Показати</button>
+    </form>
+
+    <pre id="result"></pre>
+
+    <script>
+        document.getElementById('student-form')
+            .addEventListener('submit', async (event) => {
+                event.preventDefault();
+
+                const id = document.getElementById('student-id').value;
+                const result = document.getElementById('result');
+
+                try {
+                    const response = await fetch(`/students/${id}`);
+
+                    if (response.status === 404) {
+                        result.textContent = 'Картку не знайдено в кеші.';
+                        return;
+                    }
+
+                    if (!response.ok) {
+                        throw new Error(`HTTP ${response.status}`);
+                    }
+
+                    const student = await response.json();
+                    result.textContent = JSON.stringify(student, null, 2);
+                } catch (error) {
+                    result.textContent = `Помилка: ${error.message}`;
+                }
+            });
+    </script>
+</body>
+</html>
